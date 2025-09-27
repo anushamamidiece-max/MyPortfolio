@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anusha's Portfolio</title>
+  <style>/* Reset default margins and paddings */
+* {
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+/* Body base styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color:
+  color: #333;
+}
+header {
+  background-color:linear-gradient(90deg, #ff7e5f, #feb47b);; 
+  color:darkblue;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+nav button {
+  background-color:darkmagenta;
+  color:darkorange;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav button:hover {
+  background-color:green;
+  color: white;
+}
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+section {
+  margin-bottom: 50px;
+  background-color:lightpink;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: black;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color:darkblue;
+}
+
+section h3 {
+  margin-top: 15px;
+  color: #333;
+}
+ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+/* Different colors for each section */
+#about {
+  background-color: #e0f7fa; /* Light cyan */
+}
+
+#skills {
+  background-color: #fff3e0; /* Light orange */
+}
+
+#projects {
+  background-color: #f3e5f5; /* Light purple */
+}
+
+#contact {
+  background-color: #e8f5e9; /* Light green */
+}
+/* Navigation buttons */
+header nav button {
+  background-color: #ffffff;  /* white button */
+  color: #ff6f61;             /* coral text to match header */
+  border: 2px solid #ff6f61;  /* border same as text color */
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 25px;        /* rounded button */
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;  /* smooth hover effect */
+}
+
+header nav button:hover {
+  background-color: #ff6f61;  /* coral background on hover */
+  color: white;                /* text becomes white */
+  transform: scale(1.1);       /* slight zoom effect */
+}
+header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  background: linear-gradient(darkmagenta);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color:lightcoral /* light background for contrast */
+  color: #333;
+}</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>MAMIDI ANUSHA</h1>
+    <nav>
+      <!-- Buttons instead of links -->
+      <button onclick="location.href='#about'">About</button>
+      <button onclick="location.href='#skills'">Skills</button>
+      <button onclick="location.href='#projects'">Projects</button>
+      <button onclick="location.href='#contact'">Contact</button>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- About Me Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! My name is Anusha.  
+        I’m a B.Tech final-year student in Electronics and Communication Engineering (ECE).  
+        I am passionate about learning new technologies, especially in <strong>Web Development</strong>.  
+        Currently, I am practicing HTML, CSS, and JavaScript to create interactive websites.
+      </p>
+      <p>
+        Apart from coding, I enjoy problem-solving and working on projects such as  
+        <strong>simulation of CMOS amplifier</strong> and a  
+        <strong>Resume Builder Website</strong>.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>My Skills</h2>
+      <h3>Programming & Web Development</h3>
+      <ul>
+        <li>HTML (Basics)</li>
+        <li>CSS (Basics)</li>
+        <li>JavaScript (Basics)</li>
+        <li>Core Java</li>
+        <li>Python</li>
+      </ul>
+
+      <h3>Electronics & Communication</h3>
+      <ul>
+        <li>Digital Modulation Techniques</li>
+        <li>MATLAB Simulation</li>
+        <li>Digital Signal Processing</li>
+        <li>VLSI Simulation</li>
+      </ul>
+
+      <h3>Other Skills</h3>
+      <ul>
+        <li>Problem Solving</li>
+        <li>Team Collaboration</li>
+        <li>Communication Skills</li>
+        <li>Quick Learner</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <article>
+        <h3>CMOS Amplifier</h3>
+        <p>
+          Designed and analyzed a <strong>CMOS amplifier</strong> as part of my Electronics coursework.  
+          This project involved studying transistor-level behavior, biasing techniques, and frequency response analysis.  
+          <br> <em>Tools used:</em> Tanner S-Edit.
+        </p>
+      </article>
+
+      <article>
+        <h3>Resume Builder Website</h3>
+        <p>
+          Developed a <strong>web-based resume builder</strong> where users can enter their details and download a formatted resume in PDF.  
+          Strengthened skills in HTML and CSS.  
+          <br> <em>Tools used:</em> HTML, CSS.
+        </p>
+      </article>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30" placeholder="Write your message"></textarea><br><br>
+
+        <input type="submit" value="Send">
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Anusha | My Portfolio</p>
+  </footer>
+
+</body>
+</html>
